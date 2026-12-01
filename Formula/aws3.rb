@@ -1,23 +1,23 @@
 class Aws3 < Formula
   desc 'Fast command compatible with aws s3'
   homepage 'https://github.com/itchyny/aws3'
-  version '0.4.0'
+  version '0.5.0'
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url 'https://github.com/itchyny/aws3/releases/download/v0.4.0/aws3-v0.4.0-aarch64-apple-darwin.zip'
-      sha256 '99fee0219ed4c5cd095c3c89ffb53f599c699c9a228bf8733a09a45c98b0ee61'
+      url 'https://github.com/itchyny/aws3/releases/download/v0.5.0/aws3-v0.5.0-aarch64-apple-darwin.zip'
+      sha256 '1fb9dd57bbd10185fa7a10e10306ec1acf00c95c3e134bad95a35a89904b706f'
     elsif Hardware::CPU.intel?
-      url 'https://github.com/itchyny/aws3/releases/download/v0.4.0/aws3-v0.4.0-x86_64-apple-darwin.zip'
-      sha256 'b1737edb109c6b472fe491184d71a860a7d9a144c24267c283e1b4238fd78db8'
+      url 'https://github.com/itchyny/aws3/releases/download/v0.5.0/aws3-v0.5.0-x86_64-apple-darwin.zip'
+      sha256 '8837796a90656cd8dc16a2cf0c41ec92cdb75b905d0ece839175ea5f3800fe66'
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url 'https://github.com/itchyny/aws3/releases/download/v0.4.0/aws3-v0.4.0-aarch64-unknown-linux-musl.zip'
-      sha256 '8f6a84527317fac3e84704ede94f457d83c87e9208f2410266c15d2549b2194e'
+      url 'https://github.com/itchyny/aws3/releases/download/v0.5.0/aws3-v0.5.0-aarch64-unknown-linux-musl.zip'
+      sha256 'ea2c4e51d1852c9e56bca7db110fc6f9ea6a7a89c30135dff8be6732f53ced98'
     elsif Hardware::CPU.intel?
-      url 'https://github.com/itchyny/aws3/releases/download/v0.4.0/aws3-v0.4.0-x86_64-unknown-linux-musl.zip'
-      sha256 'd38611728e9022c02a7d556bb5ff3dd2eb31df5fdfae865d4939595c29d03711'
+      url 'https://github.com/itchyny/aws3/releases/download/v0.5.0/aws3-v0.5.0-x86_64-unknown-linux-musl.zip'
+      sha256 '3cfd2db1ab97f39bdb4f9e630946a85a3e4d306540fb7de66e7c60721749a856'
     end
   end
 
